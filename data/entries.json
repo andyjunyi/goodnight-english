@@ -3661,5 +3661,25 @@
       "She canceled on you at the last minute? Honestly, sounds like you dodged a bullet.",
       "I almost bought that used car. Good thing you talked me out of it — I really dodged a bullet."
     ]
+  },
+  {
+    "id": 186,
+    "date": "2026-11-29",
+    "phrase": "I'm just saying.",
+    "meaning": "「我只是說說而已啦。」— 講了不中聽的話之後，替自己留個台階下",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "conversation",
+      "softening",
+      "american-english",
+      "informal"
+    ],
+    "analysis": "字面上是「我只是在說」，但重量全在那個 just——它像一塊軟墊，替剛丟出去的直話緩衝一下。美國年輕人常用：剛吐槽完朋友的衣服、提醒同事這樣做會出事，怕氣氛僵掉，馬上補一句 I'm just saying，意思是「我沒別的意思，你參考就好」，把判斷權推回給對方。它很像台灣人講「我沒有要管你喔，只是提醒一下」，帶著善意，也帶著一點「你自己看著辦」。學生容易只讀成「我只是說」，聽不出那股欲言又止。教學上可做角色扮演：先講一句直接評語，再加這句，讓學生感受語氣從指責變成建議。但它救不了真正的失言，講多了反而像碎念。",
+    "examples": [
+      "That outfit might be a little casual for a wedding — I'm just saying.",
+      "I'm not telling you what to do, I'm just saying you might regret it later.",
+      "He's late every single time. I'm just saying."
+    ]
   }
 ]
