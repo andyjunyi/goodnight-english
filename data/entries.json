@@ -3681,5 +3681,25 @@
       "I'm not telling you what to do, I'm just saying you might regret it later.",
       "He's late every single time. I'm just saying."
     ]
+  },
+  {
+    "id": 187,
+    "date": "2026-11-30",
+    "phrase": "Skill issue.",
+    "meaning": "「那是你自己功力不夠啦。」— 一句帶點嗆聲又帶點玩笑的回嘴，把對方的失敗歸給他的技術",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "gaming",
+      "internet",
+      "teasing",
+      "informal"
+    ],
+    "analysis": "字面上是「技術問題」，但真正的意思更接近「你不行，不是遊戲不行」。這個說法從電玩圈長出來：隊友死了怪遊戲太難、怪手把不靈、怪網路太慢，旁邊的人就會冷冷回一句 Skill issue，意思是「問題不在遊戲，在你」。後來它跑出遊戲圈，變成萬用回嘴：有人抱怨手機拍照很糊、抱怨麵包烤焦、抱怨怎麼都追不到喜歡的人，朋友都可以用這四個字收尾，語氣介於吐槽和鼓勵之間。它很像台灣學生講「這是技術問題，不是裝備問題」，只是更短、更跩。教學上要注意：這句只適合熟朋友之間，對長輩或同事講會很像在嘲笑人；講的時候加個微笑或 That's a skill issue, my friend，殺傷力會小很多。想反擊的人則常回 cope 或 其實我只是沒認真。",
+    "examples": [
+      "You lost again? Sounds like a skill issue to me.",
+      "My photos keep coming out blurry. — Skill issue. Just hold the phone still.",
+      "He said the test was too hard, but honestly? Skill issue."
+    ]
   }
 ]
