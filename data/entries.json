@@ -3701,5 +3701,24 @@
       "My photos keep coming out blurry. — Skill issue. Just hold the phone still.",
       "He said the test was too hard, but honestly? Skill issue."
     ]
+  },
+  {
+    "id": 188,
+    "date": "2026-12-01",
+    "phrase": "I'm on the fence.",
+    "meaning": "我還在猶豫、拿不定主意 — 像坐在圍牆上，兩邊都還沒跳下去",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "decision",
+      "daily-conversation",
+      "metaphor"
+    ],
+    "analysis": "字面意思是「我坐在籬笆上」：一道牆隔開兩戶人家，你騎在牆上，左邊右邊都看得到，就是不肯跳進任何一邊。這個畫面很美，因為它把「猶豫」畫成了動作。美國人日常用它來談各種小決定：要不要換手機、週末去不去那場演唱會、朋友約的餐廳好不好吃，都可以說 I'm on the fence about it。它比 I can't decide 多了一層「我兩邊都懂，只是還沒選」的味道。要注意的是，同一個 sit on the fence 用在政治人物身上會變成貶義，指「不表態、騎牆派」，所以講自己的時候輕鬆可愛，講別人時就得看交情。教學上建議先讓學生想像騎在牆上的畫面，再帶句型 on the fence about + 名詞／V-ing，最後補一句 come off the fence（終於做出決定），學生很快就能用。",
+    "examples": [
+      "I'm still on the fence about whether to go to the concert on Friday.",
+      "She's on the fence about buying a new phone — hers still works fine.",
+      "Are you coming on the trip or not? You can't stay on the fence forever."
+    ]
   }
 ]
