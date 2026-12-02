@@ -3720,5 +3720,25 @@
       "She's on the fence about buying a new phone — hers still works fine.",
       "Are you coming on the trip or not? You can't stay on the fence forever."
     ]
+  },
+  {
+    "id": 189,
+    "date": "2026-12-02",
+    "phrase": "Sounds like a plan.",
+    "meaning": "聽起來不錯，就這麼辦 — 爽快答應對方提議的說法",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "agreement",
+      "casual",
+      "making-plans",
+      "conversation"
+    ],
+    "analysis": "「Sounds like a plan.」直譯是「聽起來像個計畫」，真正的功能卻是一聲「答應」。朋友說「六點老地方見」，你回這句，就等於中文的「好啊，就這麼說定」——比 OK 有溫度，也比 Sure 更主動，好像你也參與了這個安排的成形。美國年輕人講它時語調輕鬆，後面常接 Cool, see you then. 收尾。要注意它回應的是有具體內容的提議：時間、地點、做法；對方只是隨口問「要不要出去玩」，回這句就有點跳。教學上可讓學生兩人一組，一人提計畫，另一人只能從 Sure.、Sounds good.、Sounds like a plan. 挑一句回應，再比較語氣差異。",
+    "examples": [
+      "How about we grab dinner at seven and catch the late movie after? Sounds like a plan.",
+      "You bring the snacks, I'll handle the drinks. — Sounds like a plan.",
+      "Let's hit the library first, then get bubble tea if we finish early. — Sounds like a plan. See you at ten."
+    ]
   }
 ]
