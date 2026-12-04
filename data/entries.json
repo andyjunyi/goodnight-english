@@ -3760,5 +3760,25 @@
       "I told myself I'd only buy one thing, then walked out with three. That's so real.",
       "She says she's fine but clearly isn't? That is so real."
     ]
+  },
+  {
+    "id": 191,
+    "date": "2026-12-04",
+    "phrase": "water under the bridge",
+    "meaning": "過去就算了、往事已成雲煙——過去的不愉快沒必要再計較",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "forgiveness",
+      "relationships",
+      "daily-conversation",
+      "time"
+    ],
+    "analysis": "「Water under the bridge」字面是「橋下流過的水」——河水流過橋下就再也回不來，比喻「事情過去了就算了，別再翻舊帳」。它常出現在和好的場合：朋友吵架後復合、同事為舊誤會道歉，都可以說 It's water under the bridge。它和 let bygones be bygones 意思接近，但更口語，像在說「那都過去啦」。要注意它指的是「已經不再重要、也不再生氣」，不是「假裝沒發生」。教學上可讓學生想像河水流過橋的畫面，再搭配和好的情境做對話練習。",
+    "examples": [
+      "We had a huge fight last year, but it's all water under the bridge now — we're actually good friends.",
+      "Don't worry about the money you borrowed. It's water under the bridge.",
+      "A: \"I'm still sorry about what I said at the meeting.\" B: \"Honestly, that's water under the bridge.\""
+    ]
   }
 ]
