@@ -3780,5 +3780,25 @@
       "Don't worry about the money you borrowed. It's water under the bridge.",
       "A: \"I'm still sorry about what I said at the meeting.\" B: \"Honestly, that's water under the bridge.\""
     ]
+  },
+  {
+    "id": 192,
+    "date": "2026-12-05",
+    "phrase": "You good?",
+    "meaning": "你還好嗎？／這樣可以嗎？——用語氣決定是關心還是確認",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "spoken-english",
+      "checking-in",
+      "casual",
+      "american"
+    ],
+    "analysis": "「You good?」是 “Are you OK?” 的口語簡化版，be 動詞被省略，是美國年輕人典型的省字法。它有兩種用法：看到對方臉色不對或突然沉默，是問「你還好嗎？」；講完計畫順口補一句，則是確認「這樣你可以嗎？」。差別全靠語氣：語調上揚、眉頭一皺是關心；語調平、手一攤就是確認。它比 “Are you okay?” 更輕鬆、不給壓力。台灣學生常照課本說 “Are you fine?”，母語者幾乎不這樣講。教學可用「電梯裡遇到臉色差的同事」和「朋友臨時改時間」兩個情境，練同一句話的兩種語氣。",
+    "examples": [
+      "You good? You've been staring at your phone for like ten minutes.",
+      "I'm gonna push our meeting to three — you good with that?",
+      "He tripped on the stairs, and all I said was “You good?” — then we both cracked up."
+    ]
   }
 ]
