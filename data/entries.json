@@ -3800,5 +3800,25 @@
       "I'm gonna push our meeting to three — you good with that?",
       "He tripped on the stairs, and all I said was “You good?” — then we both cracked up."
     ]
+  },
+  {
+    "id": 193,
+    "date": "2026-12-06",
+    "phrase": "Be so for real.",
+    "meaning": "「你是認真的嗎？」——表示不敢相信，覺得對方在開玩笑或太扯",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "daily-conversation",
+      "gen-z",
+      "disbelief",
+      "american"
+    ],
+    "analysis": "字面上，be 是命令式的「給我……」，so 幫語氣加重，for real 就是「真的」，湊起來像「給我認真一點」，但真正在用的時候意思是「你有沒有搞錯」「別鬧了」，用來回應一件讓你難以置信的事。它的源頭是 for real，原本是街頭口語裡確認「真的假的」，後來進了網路，兩三年前 Gen Z 在 TikTok 上把它加長成 be so for real，吐槽味就更重，訊息裡常縮寫成 be fr。給學生一個情境：同學說「我昨天讀了十個小時」，你翻個白眼回一句 Be so for real.；朋友說「我天生就是當網紅的料」，你就說 Be so for real right now.。教學上要提醒，這句帶著吐槽和撒嬌的混合語氣，對好朋友很好用，對教授、面試官、長輩就不適合；可對照中文的「你在開玩笑吧」，學生一聽就懂。語調上揚是驚訝，壓平再加一個眼神就是「少來」。",
+    "examples": [
+      "You finished the whole project in one night? Be so for real.",
+      "Be so for real right now — you're telling me the test is tomorrow?",
+      "He says he never studies and still gets straight A's. Yeah, be so for real."
+    ]
   }
 ]
