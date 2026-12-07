@@ -3820,5 +3820,25 @@
       "Be so for real right now — you're telling me the test is tomorrow?",
       "He says he never studies and still gets straight A's. Yeah, be so for real."
     ]
+  },
+  {
+    "id": 194,
+    "date": "2026-12-07",
+    "phrase": "in over your head",
+    "meaning": "超出自己能應付的程度——事情多到或難到快被淹沒了",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "daily-conversation",
+      "work",
+      "overwhelm",
+      "american"
+    ],
+    "analysis": "「In over your head」字面是「水已經淹過頭頂」——本來只是游泳池裡的畫面，後來變成「陷得比自己能應付的還深」。它可以是能力不夠，例如接了一個遠超過自己程度的專案；也可以是事情太多，答應了一堆事，忙到喘不過氣。它和 have a lot on my plate 有點像，但更強調「已經掉進去、正在水裡掙扎」，帶一點求救的意味。台灣學生很熟 drown 這個字，其實這句就是「快被淹沒」的畫面版。教學上可以讓學生想像腳踩不到底、水淹到鼻子的感覺，再套進「選了一門超難的課」「第一次帶團隊」這些情境。要提醒的是，它多半用來自嘲或關心別人，不是罵人；對朋友說 You're in over your head，語氣其實是「要不要我幫你」。常見搭配有 get in over your head（一頭栽進去）和 be in over your head（已經在裡面了）。",
+    "examples": [
+      "I thought I could handle five classes this semester, but honestly, I'm in way over my head.",
+      "She agreed to plan the whole event by herself — now she's totally in over her head.",
+      "A: \"Maybe I'll take on that freelance project too.\" B: \"Don't get in over your head — you're already working weekends.\""
+    ]
   }
 ]
