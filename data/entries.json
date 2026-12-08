@@ -3840,5 +3840,25 @@
       "She agreed to plan the whole event by herself — now she's totally in over her head.",
       "A: \"Maybe I'll take on that freelance project too.\" B: \"Don't get in over your head — you're already working weekends.\""
     ]
+  },
+  {
+    "id": 195,
+    "date": "2026-12-08",
+    "phrase": "It's worth a shot.",
+    "meaning": "值得一試——反正沒試也不知道，試了再說",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "conversation",
+      "encouragement",
+      "american",
+      "casual"
+    ],
+    "analysis": "「Shot」這個字你第一個想到的可能是「射擊」，但在美式口語裡它更常是「嘗試」的意思，就跟中文說「投一球看看」一樣。所以 It's worth a shot 字面是「這一發值得打」，實際意思是「值得一試」。有一說是從籃球來的：take a shot 就是出手投籃，投了才有機會進，不投永遠是零。美國人很常用這句話鼓勵別人，也常用來替自己找台階——反正最壞就是沒成，那又有什麼損失？台灣學生最容易卡在「不敢試」這件事上：想投實習履歷、想報名演講比賽、想舉手問老師能不能補交作業，心裡演練了十遍還是不敢開口。這時候只要在心裡說一句 It's worth a shot，行動門檻就低很多。教學上可以教三個親戚一起記：give it a shot（試試看，最口語）、take a shot at it（動手試）、worth a try（同義，稍微正式一點）。要注意的是，這句通常用 it 當主詞，說成 You're worth a shot 會變成「你值得被開一槍」，是很好笑但很尷尬的雙關，課堂上可以直接拿來當反例，學生會記得很牢。",
+    "examples": [
+      "I don't know if they'll accept late applications, but it's worth a shot.",
+      "A: \"Do you think I should ask her out?\" B: \"Worst she can say is no. It's worth a shot.\"",
+      "The internship is a long shot, but I'm going to apply anyway — it's worth a shot."
+    ]
   }
 ]
