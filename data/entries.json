@@ -3880,5 +3880,25 @@
       "A: \"You're still watching that drama?\" B: \"Don't judge me, I'm lowkey obsessed with this.\"",
       "He pretends he doesn't care about the band, but he's lowkey obsessed with this album."
     ]
+  },
+  {
+    "id": 197,
+    "date": "2026-12-10",
+    "phrase": "Don't jump the gun.",
+    "meaning": "別操之過急——時間還沒到，就先急著行動了",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "daily-conversation",
+      "decision-making",
+      "timing",
+      "warning"
+    ],
+    "analysis": "Jump the gun 的字面是「跳過那把槍」，畫面來自田徑與賽馬：起跑槍還沒響，選手就搶先衝出去，也就是偷跑。所以它現在專指「時機還沒成熟就搶先行動、操之過急」，而且通常帶著一點提醒的意味。台灣學生最常遇到的情境其實天天在發生：備取還沒公布就在群組宣布「我上了」、對方只是已讀不回就認定「我們分手了」、期末考還沒考完就先說「我一定被當」——這些都是 jumping the gun。教學上建議連同它的好搭檔一起教：最實用的是祈使句 Don't jump the gun.，等於中文的「先別急」。要軟化語氣可以加 a little 或 kind of，例如 You're kind of jumping the gun.，聽起來像提醒而不是責備。另外提醒學生，它強調的是「太早」，不是「做錯」；如果重點是「沒想清楚就投入」，用 rush into 會更精準。",
+    "examples": [
+      "Don't jump the gun — the results don't come out until Friday.",
+      "I think we jumped the gun on booking the flights. The dates might still change.",
+      "A: \"She liked your photo. She's totally into you.\" B: \"Whoa, don't jump the gun.\""
+    ]
   }
 ]
