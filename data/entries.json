@@ -3900,5 +3900,25 @@
       "I think we jumped the gun on booking the flights. The dates might still change.",
       "A: \"She liked your photo. She's totally into you.\" B: \"Whoa, don't jump the gun.\""
     ]
+  },
+  {
+    "id": 198,
+    "date": "2026-12-11",
+    "phrase": "Don't sweat it.",
+    "meaning": "別擔心、小事一樁——比 Don't worry 更輕鬆的口語安慰",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-conversation",
+      "reassurance",
+      "spoken-english",
+      "polite-reply",
+      "casual"
+    ],
+    "analysis": "Don't sweat it 的字面是「別為這件事流汗」——事情還沒大到值得你冒汗，也就是「別擔心、沒關係、小事啦」，比 Don't worry 更輕鬆。美國年輕人常用在兩個時機：別人道歉時（遲到、忘了回訊息），回一句 Don't sweat it. 就等於「沒事啦」；或對方正在緊張，你用這句話安撫。教學上要提醒，它偏口語，正式信件仍用 Don't worry about it. 較妥。另外 No sweat. 常回應別人的道謝，等於「舉手之勞」。課堂上可讓學生練「道歉—回應」對話。",
+    "examples": [
+      "A: \"Sorry I'm late — the traffic was insane.\" B: \"Don't sweat it, we just sat down.\"",
+      "You forgot your notes? Don't sweat it. I'll send you mine.",
+      "Don't sweat it. I'll cover the bill this time."
+    ]
   }
 ]
