@@ -3920,5 +3920,25 @@
       "You forgot your notes? Don't sweat it. I'll send you mine.",
       "Don't sweat it. I'll cover the bill this time."
     ]
+  },
+  {
+    "id": 199,
+    "date": "2026-12-12",
+    "phrase": "That hits different.",
+    "meaning": "這感覺特別不一樣——比平常更有感、更打中人心",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "daily-conversation",
+      "internet",
+      "social-media",
+      "expressing-feelings"
+    ],
+    "analysis": "hits different 字面是「打擊的方式不一樣」，意思是「感受完全不同、特別有感覺」。美國年輕人用它形容某件事比平常更有共鳴：深夜開車聽老歌、出國一年後喝到家鄉的珍奶，都能說 This hits different. 語氣帶著一點私人的情緒，像在說「這個對我來說就是不一樣」。它從網路迷因紅起來，現在口語和社群貼文都很常見。教學時要提醒：主詞放「事物」不放人，別用 You hit different 讚美人（那是玩梗）。很適合放在「表達感受」單元，讓學生描述自己的小確幸。",
+    "examples": [
+      "This song hits different at 2 a.m. when you're driving alone.",
+      "Bubble tea from home hits different after a year abroad.",
+      "A: \"Why do you always come here?\" B: \"I don't know, the coffee just hits different.\""
+    ]
   }
 ]
