@@ -3940,5 +3940,25 @@
       "Bubble tea from home hits different after a year abroad.",
       "A: \"Why do you always come here?\" B: \"I don't know, the coffee just hits different.\""
     ]
+  },
+  {
+    "id": 200,
+    "date": "2026-12-13",
+    "phrase": "Can I take a rain check?",
+    "meaning": "這次先欠著，改天再約好嗎？——委婉地延後邀約",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "daily-conversation",
+      "politeness",
+      "social",
+      "american-culture"
+    ],
+    "analysis": "rain check 原本是棒球場的「雨票」：比賽因雨取消，可拿票根換下一場的票。後來這個字走進生活，變成「這次先欠著、下次再約」的委婉說法。朋友臨時約你吃宵夜，你累到不行又不想直接說 no 掃興，就可以回 Can I take a rain check? 意思是「改天好嗎」，對方聽起來是被尊重，而不是被拒絕。美國年輕人很常用。教學時可提醒：它通常表示「延後」而非「永久拒絕」，後面加 on that、on dinner 更自然；正式場合改用 Could we reschedule? 更得體。",
+    "examples": [
+      "I'm swamped tonight — can I take a rain check on dinner?",
+      "A: \"Movie on Friday?\" B: \"Rain check? I've got a paper due Saturday.\"",
+      "He asked me out, but I took a rain check and said maybe next week."
+    ]
   }
 ]
