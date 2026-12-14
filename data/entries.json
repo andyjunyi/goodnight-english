@@ -3960,5 +3960,25 @@
       "A: \"Movie on Friday?\" B: \"Rain check? I've got a paper due Saturday.\"",
       "He asked me out, but I took a rain check and said maybe next week."
     ]
+  },
+  {
+    "id": 201,
+    "date": "2026-12-14",
+    "phrase": "Give me a sec.",
+    "meaning": "等我一下，馬上就好",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "daily-conversation",
+      "spoken-english",
+      "informal",
+      "american-culture"
+    ],
+    "analysis": "sec 是 second 的口語縮寫，Give me a sec. 字面是「給我一秒」，實際就是「等我一下、馬上就好」。它比正式的 Wait a moment. 輕鬆許多，是美國人日常高頻用語，店員查資料、朋友回訊息都用它。課堂上被點到、需要幾秒整理答案時，也能這樣自然回應。教學上提醒三點：一是口語場合用，正式信件改說 Give me a second 較得體；二是加 just 更自然；三是別和 Wait a second! 搞混，後者常帶驚訝或微不耐煩，像「欸，等等！」。語調放平、帶著微笑就很友善。",
+    "examples": [
+      "A: Are you ready to go? B: Give me a sec — I just need to grab my keys.",
+      "Just give me a sec, and I'll send you the link.",
+      "Can you give me a sec? I'm checking if we still have that in stock."
+    ]
   }
 ]
