@@ -3980,5 +3980,25 @@
       "Just give me a sec, and I'll send you the link.",
       "Can you give me a sec? I'm checking if we still have that in stock."
     ]
+  },
+  {
+    "id": 202,
+    "date": "2026-12-15",
+    "phrase": "No shot.",
+    "meaning": "不會吧！／想都別想。",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "daily-conversation",
+      "reaction",
+      "gen-z",
+      "informal"
+    ],
+    "analysis": "shot 在這裡不是射擊，而是延伸成「可能性」。字面是「沒有機會」，但在美國年輕人口語裡有兩種用法：一是強烈的難以置信，等於「不會吧、怎麼可能」，同學說他昨晚十點就睡了，你可以回一句 No shot!；二是乾脆的拒絕，等於「想都別想」，朋友半夜約你打球，回 No shot 就結案。它比 Really? 更年輕、比 No way 更口語。教學上提醒：這是聊天用語，別寫進正式作文；語調上揚表示驚訝，壓低平穩就是拒絕。台灣學生在 YouTube 留言和訊息往來中很常遇到，學會後回應會自然許多。",
+    "examples": [
+      "No shot you finished the whole project last night — how did you pull that off?",
+      "A: Can I borrow your car for the weekend? B: No shot. I need it myself.",
+      "No shot! You actually met the YouTuber in person?"
+    ]
   }
 ]
