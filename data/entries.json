@@ -4040,5 +4040,24 @@
       "A: You're leaving already? B: Yeah, I'm gonna head out — I've got an early class tomorrow.",
       "Let me grab my jacket and I'm gonna head out."
     ]
+  },
+  {
+    "id": 205,
+    "date": "2026-12-18",
+    "phrase": "The math isn't mathing.",
+    "meaning": "數字對不上，邏輯說不通。",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "internet",
+      "daily-conversation",
+      "spoken-english"
+    ],
+    "analysis": "math 在這裡被當成動詞用，字面是「數學沒有在數學」，意思是「這個數學算不通」，引申為「數字對不上、邏輯說不通」。這句大約 2018 年在美國網路開始流行，現在是年輕人日常吐槽的固定說法。生活情境：朋友算帳發現金額怪怪的，或你發現老師配分加起來不到一百分，都可以說 The math isn't mathing. 教學提醒：主詞固定用 the math，不要說成 My math is not mathing；語氣帶點無奈和吐槽，講完通常會補上你自己算出來的數字，讓對方懂你在疑惑什麼。",
+    "examples": [
+      "We only ordered two drinks, but the bill says 800 bucks — the math isn't mathing.",
+      "The math isn't mathing: I studied for ten hours and still failed.",
+      "A: Why does he have three jobs and no money? B: Right? The math isn't mathing."
+    ]
   }
 ]
