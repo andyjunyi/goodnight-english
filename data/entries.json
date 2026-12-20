@@ -4079,5 +4079,24 @@
       "A: We only have two days left. B: Relax — we can pull this off.",
       "He pulled off the surprise party without her finding out."
     ]
+  },
+  {
+    "id": 207,
+    "date": "2026-12-20",
+    "phrase": "I'll take your word for it.",
+    "meaning": "好，就信你說的（不再多問、也不再查證）",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "spoken-english",
+      "daily-conversation",
+      "american-culture"
+    ],
+    "analysis": "take someone's word for it 字面是「把某人的話當成事實收下」，也就是「就相信你說的，不再追問查證」。語氣禮貌也帶點保留：對方說得很有把握，你選擇信他，美國人常回一句 I'll take your word for it. 表示「好，我信你」。情境：朋友說那家麵店超好吃，你沒吃過也懶得查，就可以這樣答。教學提醒：word 一律用單數，不能說 take your words；反過來要人相信你，就說 Take my word for it.（我說的準沒錯），語氣積極得多。",
+    "examples": [
+      "I've never tried that place, but I'll take your word for it.",
+      "A: Trust me, the shortcut saves twenty minutes. B: Okay, I'll take your word for it.",
+      "She said the movie was worth watching, so I'll take her word for it."
+    ]
   }
 ]
