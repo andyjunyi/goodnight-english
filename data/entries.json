@@ -4118,5 +4118,25 @@
       "That outfit is a ten out of ten — no notes.",
       "The teacher explained the whole thing in five minutes. No notes. Just perfect."
     ]
+  },
+  {
+    "id": 209,
+    "date": "2026-12-22",
+    "phrase": "Let's put a pin in it.",
+    "meaning": "先擱著，等一下再談（暫時保留、不是放棄）",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "daily-conversation",
+      "workplace",
+      "spoken-english",
+      "american-culture"
+    ],
+    "analysis": "pin 是「大頭針」，put a pin in it 字面是「在這裡插一根針做記號」，像在書上別個書籤，提醒自己回頭再看。美國年輕人開會或討論很常用：話題扯遠了、一時講不完，就說 Let's put a pin in it.，意思是「先擱著，等一下再回來」。它比 Let's drop it 客氣多了——不是不談，只是晚點談。台灣學生常誤聽成「算了、別提了」，其實它是把話題留住。教學上可練先肯定再延後：That's a good point — let's put a pin in it. 記法：pin 是標記，不是垃圾桶。",
+    "examples": [
+      "That's a good point — let's put a pin in it and come back to it after the break.",
+      "We're going in circles. Can we put a pin in this and move on?",
+      "I'll put a pin in the trip planning until my exam schedule is out."
+    ]
   }
 ]
