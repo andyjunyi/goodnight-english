@@ -4138,5 +4138,24 @@
       "We're going in circles. Can we put a pin in this and move on?",
       "I'll put a pin in the trip planning until my exam schedule is out."
     ]
+  },
+  {
+    "id": 210,
+    "date": "2026-12-23",
+    "phrase": "You read my mind.",
+    "meaning": "你怎麼知道我在想什麼！／正中下懷",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-conversation",
+      "spoken-english",
+      "american-culture",
+      "friendship"
+    ],
+    "analysis": "read 是「讀」，mind 是「心思」，字面是「讀懂對方的內心」——好像對方把心裡話寫在紙上，你一眼就看穿。它不是超能力，而是美國日常對話裡很暖的接話：朋友剛好說中你想的事，回一句 You read my mind.，就等於「你怎麼知道！」或「正中下懷」。時機是別人正好提出你當下想要的：你心裡才想著要開冷氣，對方就問「要不要開冷氣？」，這時說它最貼切。台灣學生要注意語氣帶著笑意，別念成質問句。教學上可玩「許願接龍」：一人說出願望，另一人搶先說出同一句，在笑聲裡就記住了。",
+    "examples": [
+      "A: Want to grab coffee before class? B: You read my mind — I was just about to ask you.",
+      "I was starving, and then you showed up with pizza. You read my mind!",
+      "You read my mind — I was literally just about to say we should turn the AC on."
+    ]
   }
 ]
