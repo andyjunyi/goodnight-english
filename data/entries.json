@@ -4157,5 +4157,24 @@
       "I was starving, and then you showed up with pizza. You read my mind!",
       "You read my mind — I was literally just about to say we should turn the AC on."
     ]
+  },
+  {
+    "id": 211,
+    "date": "2026-12-24",
+    "phrase": "What's the lore?",
+    "meaning": "這整件事的來龍去脈是什麼？（網路流行語）",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "internet",
+      "social-media",
+      "daily-conversation"
+    ],
+    "analysis": "lore 原本是「傳說、典故」，在奇幻小說和遊戲裡專指世界觀背後的設定故事。現在美國年輕人把它搬到日常：朋友之間一段你不懂的恩怨、一則看不懂的八卦，都能問一句 What's the lore?，意思是「快跟我講來龍去脈」。它比 tell me what happened 輕鬆，還帶著看熱鬧的興奮感，常出現在群組聊天和留言區。台灣學生可以想成「欸這什麼八點檔，快更新！」的語氣。教學時提醒：lore 通常當不可數名詞；問句很短，語調要上揚帶笑。讓學生拿自己追的偶像或班上梗圖互問 What's the lore?，一問一答就記住。",
+    "examples": [
+      "Okay, you two clearly have history — what's the lore?",
+      "Wait, who is this guy and why is he everywhere? What's the lore?",
+      "I need the lore before I can take anyone's side in this drama."
+    ]
   }
 ]
