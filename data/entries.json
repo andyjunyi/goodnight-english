@@ -4176,5 +4176,25 @@
       "Wait, who is this guy and why is he everywhere? What's the lore?",
       "I need the lore before I can take anyone's side in this drama."
     ]
+  },
+  {
+    "id": 212,
+    "date": "2026-12-25",
+    "phrase": "You're preaching to the choir.",
+    "meaning": "你說的我都同意，不用說服我了（自己人啦）",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "daily-conversation",
+      "spoken-english",
+      "american-culture",
+      "agreement"
+    ],
+    "analysis": "preach 是牧師講道，choir 是教堂唱詩班——光看字面是「你在跟唱詩班講道」，也就是對一群早就信主的人宣揚福音。它的意思正是：你講的道理，我本來就同意，你不用再費力說服我。美國人常在對話裡用它來表示同陣營，比如同事抱怨「我們真的要早點開會」，你可以回這句。台灣學生可以想成「你講的我都懂啦，我就是站在你這邊」。要注意它是認同，不是嗆人，但若語氣太衝仍可能顯得敷衍，最好配著笑或點頭。教學時建議放在「討論議題」單元，讓學生練習先認同再補充自己的看法。",
+    "examples": [
+      "A: We really need to stop eating out so much. B: You're preaching to the choir — I've been saying that for months.",
+      "Telling a room full of teachers that students need more sleep? You're preaching to the choir.",
+      "He told me to save my money, but honestly, he's preaching to the choir."
+    ]
   }
 ]
