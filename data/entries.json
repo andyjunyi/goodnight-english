@@ -4196,5 +4196,25 @@
       "Telling a room full of teachers that students need more sleep? You're preaching to the choir.",
       "He told me to save my money, but honestly, he's preaching to the choir."
     ]
+  },
+  {
+    "id": 213,
+    "date": "2026-12-26",
+    "phrase": "I'll see what I can do.",
+    "meaning": "我盡量想辦法（但不保證一定成）",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "spoken-english",
+      "workplace",
+      "polite-english",
+      "daily-conversation"
+    ],
+    "analysis": "先拆字面：I'll see 是「我再看看」，what I can do 是「我能做的事」，合起來就是「我會看看我能做到什麼地步」。關鍵在「不把話說死」——我願意幫，但不先掛保證。美式溝通很習慣留這種餘地：直接說 no 太硬，拍胸脯說 yes 又怕做不到，這句剛好卡在中間。台灣學生要小心：中文的「我再看看」常是委婉拒絕，但英文這句通常是真心願意試，只是結果不確定，別急著認定對方在敷衍。同事請你幫忙、店員幫你查貨都合用。教學上可放在「婉拒與承諾」單元，和 I'll try my best. 一起比較。",
+    "examples": [
+      "A: Could you get this done by Friday? B: I'll see what I can do — no promises.",
+      "I'm not sure if I can switch shifts, but I'll see what I can do.",
+      "The host said, \"Let me check if we have a table for four. I'll see what I can do.\""
+    ]
   }
 ]
