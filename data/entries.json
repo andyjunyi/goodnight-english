@@ -4216,5 +4216,25 @@
       "I'm not sure if I can switch shifts, but I'll see what I can do.",
       "The host said, \"Let me check if we have a table for four. I'll see what I can do.\""
     ]
+  },
+  {
+    "id": 214,
+    "date": "2026-12-27",
+    "phrase": "That's a side quest.",
+    "meaning": "那是打岔的支線任務（跟正事無關的小插曲）",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "Gen-Z",
+      "internet",
+      "gaming",
+      "daily-conversation"
+    ],
+    "analysis": "side 是「旁邊」，quest 是遊戲裡的「任務」，合起來就是主線劇情之外、可做可不做的「支線任務」。這說法從角色扮演遊戲借來，這幾年美國年輕人在 TikTok 上大量用它形容現實生活：正事做到一半突然跑去辦別的事，或跟主題無關卻很精彩的小插曲，都能說 That's a side quest. 台灣情境也很好對應：明明要查報告資料，卻滑了半小時貓咪影片；陪朋友去超商買飲料，結果聊了一小時八卦。教學上可提醒：這句輕鬆帶點自嘲，跟長輩或上司報告時別用；搭配 main quest（正事）對照講，學生馬上就懂。",
+    "examples": [
+      "I was supposed to write my essay, but I went on a side quest and reorganized my whole closet.",
+      "A: Why are you at the mall? Weren't you going home? B: Side quest.",
+      "My roommate's dating drama is honestly the best side quest ever."
+    ]
   }
 ]
