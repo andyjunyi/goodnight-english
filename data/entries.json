@@ -4236,5 +4236,24 @@
       "A: Why are you at the mall? Weren't you going home? B: Side quest.",
       "My roommate's dating drama is honestly the best side quest ever."
     ]
+  },
+  {
+    "id": 215,
+    "date": "2026-12-28",
+    "phrase": "Read between the lines.",
+    "meaning": "讀懂字裡行間的意思（聽出對方沒說出口的真心話）",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "communication",
+      "daily-conversation",
+      "reading-between-the-lines"
+    ],
+    "analysis": "字面上，between the lines 是「字行與字行之間」，字寫在行上，行間其實是空白，所以 read between the lines 就是「讀出沒寫出來的部分」。這說法源自早期密碼通信：真正的訊息藏在每行的間隔裡。台灣情境很常見：爸媽說「隨便你啊」，字面是給你自由，其實是生氣了；朋友回「I'm fine.」還加個句點，也是要你 read between the lines。教學上提醒：這句強調聽出弦外之音，常接 a bit 使用，如 You need to read between the lines a bit.",
+    "examples": [
+      "She said she was fine, but if you read between the lines, she's clearly not.",
+      "The company says it's \"restructuring,\" but you can read between the lines.",
+      "A: He said he's just too busy this weekend. B: Read between the lines — that's a no."
+    ]
   }
 ]
