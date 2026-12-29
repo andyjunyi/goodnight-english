@@ -4255,5 +4255,24 @@
       "The company says it's \"restructuring,\" but you can read between the lines.",
       "A: He said he's just too busy this weekend. B: Read between the lines — that's a no."
     ]
+  },
+  {
+    "id": 216,
+    "date": "2026-12-29",
+    "phrase": "Not that I know of.",
+    "meaning": "據我所知沒有（我印象中沒這回事，但不敢說百分之百）",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "daily-conversation",
+      "spoken-english",
+      "answering-questions"
+    ],
+    "analysis": "字面上是「以我所知的範圍來說，並沒有這回事」。它是回答「有沒有？知不知道？」的標準口語，比直接說 No 客氣，也比 I don't know 有禮貌——只替自己的認知負責。學生常少寫 of：Not that I know 是錯的，因為 of 回應的是問句裡的那個 of，如 Do you know of any good coffee shops?。台灣情境：同學問「學校附近有推薦的早餐店嗎？」你回 Not that I know of.，就是印象中沒有、不敢保證。建議搭配 Do you know...? 練習，尾音微降才自然。",
+    "examples": [
+      "A: Do you know if the store's open on Sundays? B: Not that I know of.",
+      "Is there a shortcut to the station? Not that I know of — I always take the main road.",
+      "A: Any complaints about the new schedule? B: Not that I know of. Everyone seems fine with it."
+    ]
   }
 ]
