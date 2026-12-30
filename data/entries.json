@@ -4274,5 +4274,24 @@
       "Is there a shortcut to the station? Not that I know of — I always take the main road.",
       "A: Any complaints about the new schedule? B: Not that I know of. Everyone seems fine with it."
     ]
+  },
+  {
+    "id": 217,
+    "date": "2026-12-30",
+    "phrase": "That's pure brain rot.",
+    "meaning": "那根本是腦腐內容（看多了會讓腦袋變鈍的廢片）",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "internet",
+      "social-media",
+      "digital-culture"
+    ],
+    "analysis": "字面上是「純粹的大腦腐爛」，但不是醫學說法，而是指又短又快、不用動腦的內容：跳舞短片、貓咪音效、看不懂的梗圖。看多了會覺得腦子被醃掉、專注力也掉了。牛津詞典 2024 年把它選為年度詞彙，可見年輕世代真的自覺「滑手機滑到變笨」。台灣學生的情境很懂：只想查個單字，卻被演算法餵了半小時廢片，抬頭一片空白。用法上可當名詞或形容詞：pure brain rot、brain-rot content。教學上先問學生「你手機裡最像 brain rot 的是什麼」，再請他們用這句評論，順便帶出 attention span。",
+    "examples": [
+      "I watched three hours of brain rot last night and remember none of it.",
+      "A: Look at this duck dancing for ten minutes. B: That's pure brain rot. Send it anyway.",
+      "I had to delete TikTok — my feed was nothing but brain rot."
+    ]
   }
 ]
