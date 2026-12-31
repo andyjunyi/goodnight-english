@@ -4293,5 +4293,24 @@
       "A: Look at this duck dancing for ten minutes. B: That's pure brain rot. Send it anyway.",
       "I had to delete TikTok — my feed was nothing but brain rot."
     ]
+  },
+  {
+    "id": 218,
+    "date": "2026-12-31",
+    "phrase": "It's still up in the air.",
+    "meaning": "事情還沒定案（結果、計畫都還懸著，沒人知道最後會怎樣）",
+    "category": "idiom",
+    "tags": [
+      "idiom",
+      "daily-conversation",
+      "spoken-english",
+      "uncertainty"
+    ],
+    "analysis": "字面是「還飄在空中、還沒落地」，形容計畫或結果還沒定下來。美國年輕人講行程、面試結果、要不要一起出去時常這樣說。台灣學生最容易漏掉 up：只說 It's in the air. 會變成「氣氛在空中」，意思就跑了。中文對應大概是「八字還沒一撇」。情境：同學問你寒假去哪玩，你回 We're not sure yet — it's still up in the air.，就是行程還沒談好。教學上可跟 pending、undecided 一起介紹，再請學生換成較正式的 It hasn't been decided yet.",
+    "examples": [
+      "A: So, are you going to that summer camp? B: It's still up in the air — I haven't heard back yet.",
+      "We want to move out, but our plan is still up in the air because of the rent.",
+      "A: What time does the concert start? B: It's still up in the air. They're supposed to announce it tomorrow."
+    ]
   }
 ]
