@@ -4312,5 +4312,25 @@
       "We want to move out, but our plan is still up in the air because of the rent.",
       "A: What time does the concert start? B: It's still up in the air. They're supposed to announce it tomorrow."
     ]
+  },
+  {
+    "id": 219,
+    "date": "2027-01-01",
+    "phrase": "You're telling me.",
+    "meaning": "「這我還會不知道嗎？」——用力附和對方的抱怨，表示我完全懂、我也一樣慘",
+    "category": "daily-phrase",
+    "tags": [
+      "daily-phrase",
+      "spoken-english",
+      "daily-conversation",
+      "agreement",
+      "empathy"
+    ],
+    "analysis": "字面是「你在告訴我」，真正的意思卻是「這我還不知道嗎？」——用來附和對方的抱怨，表示我完全懂、我也一樣慘。美國年輕人遇到大家共同的痛（塞車、天氣熱、期末考）常回 You're telling me.，語氣是無奈的認同，像中文的「可不是嗎」。台灣學生最容易聽成「請你告訴我」，其實正好相反。教學上可設計抱怨情境練回應：A: This heat is unbearable. B: You're telling me. 再補充同義的 Tell me about it. 和 I know, right?，並提醒重音放 telling 更有感，語氣才到位。",
+    "examples": [
+      "A: This line is taking forever. B: You're telling me. I've been standing here for forty minutes.",
+      "A: Finals week is brutal this year. B: You're telling me — I haven't slept in three days.",
+      "You're telling me! I've been complaining about the rent for months."
+    ]
   }
 ]
