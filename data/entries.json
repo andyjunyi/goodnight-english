@@ -4332,5 +4332,25 @@
       "A: Finals week is brutal this year. B: You're telling me — I haven't slept in three days.",
       "You're telling me! I've been complaining about the rent for months."
     ]
+  },
+  {
+    "id": 220,
+    "date": "2027-01-02",
+    "phrase": "Not me staying up till 3 a.m. again.",
+    "meaning": "「不會吧，我又熬夜到三點了」——用來自嘲、半開玩笑地承認自己做了一件有點丟臉的事",
+    "category": "slang",
+    "tags": [
+      "slang",
+      "daily-conversation",
+      "self-deprecating",
+      "internet",
+      "spoken-english"
+    ],
+    "analysis": "字面上像個否定句，其實是年輕人挖苦自己的句型：Not me + V-ing，意思是「該不會是我吧，我居然…」。說的時候常帶半開玩笑的無奈，後面接一件有點丟臉但很好笑的事，像熬夜追劇、看廣告就哭。它只是口語說法，不用倒裝成 Is it me...。台灣學生很熟的情境是：說好早睡，結果滑手機滑到凌晨三點，隔天跟朋友說 Not me staying up till 3 a.m. again.，自嘲又拉近距離。教學上可讓學生寫三句自己的 Not me 事蹟，順便練 -ing 動詞。",
+    "examples": [
+      "Not me staying up till 3 a.m. again scrolling through old photos.",
+      "A: Were you crying in the theater? B: Not me sobbing over a dog commercial.",
+      "Not me checking my phone every five minutes waiting for a text back."
+    ]
   }
 ]
